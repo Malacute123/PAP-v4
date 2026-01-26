@@ -1,0 +1,17 @@
+============================================================
+RELATÓRIO DE TRANSMISSÃO DE FICHEIRO
+============================================================
+
+Data/Hora: 2026-01-26 16:16:39
+Cliente: 10.5.50.55:56143
+
+METADADOS:
+  Nome: IURI_MALACUTE_v9.pdf
+  Tamanho: 401009 bytes
+  Pacotes: 49
+  Hash: 51acd8b803db4fda72911b79c845d01291bed40da6a617a923bf943d780a8c1d
+
+RESULTADO:
+  Corrompidos: 0
+  Status: SUCESSO
+============================================================
